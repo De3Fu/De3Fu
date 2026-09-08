@@ -64,13 +64,6 @@ Exploring feed-forward semantic 3D reconstruction by extending geometry-aware tr
 
 ---
 
-### 🔹 JVGGT
-
-Reimplementation and exploration of VGGT inference using the Jittor deep learning framework.
-
-**Keywords:** VGGT · Jittor · 3D Reconstruction
-
----
 
 ## 📝 Research Notes
 
