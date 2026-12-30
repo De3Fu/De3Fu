@@ -27,26 +27,6 @@ My research focuses on **World Models**, **3D & 4D Reconstruction**, **Video Gen
 - **Video Generation Models**: Diffusion Transformers (DiT), Flow Matching, camera-controllable video synthesis, and 3D/4D-consistent generative priors.
 - **Spatial Intelligence & Structured 3D**: Feed-forward geometry transformers (VGGT / SegVGGT), semantic 3D reconstruction, object queries, and CAD retrieval & alignment.
 
-## 📄 Publications
-
-### 1. Towards Robust Sparse-View 3D Gaussian Splatting via Hierarchical Depth and Multi-View Consistency
-**ACM ICMR 2026**
-
-We investigate sparse-view 3D Gaussian Splatting and improve geometric reconstruction quality through hierarchical depth supervision and multi-view consistency.
-
-`3D Gaussian Splatting` · `Sparse-View Reconstruction` · `Depth Prior`  
-Paper · Code · Project Page *(coming soon)*
-
----
-
-### 2. Generative AI for Online Collaborative Learning
-**ICDEL · Best Student Paper Award**
-
-We investigate how Generative AI influences interaction structures and discussion quality in online collaborative learning.
-
-`Large Language Models` · `NLP` · `Social Network Analysis`  
-Paper · Code
-
 ## 🚀 Selected Research Projects
 
 - **SegGeoGS** — Sparse-view 3D Gaussian Splatting with hierarchical depth supervision and multi-view geometric consistency.

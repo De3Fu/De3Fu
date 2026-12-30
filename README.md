@@ -159,13 +159,6 @@ My research explores the convergence of **World Models**, **3D & 4D Reconstructi
   <img src="./assets/divider.svg" alt="Animated spatial divider" width="100%" />
 </div>
 
-## 📄 Publications | 学术论文
-
-| Paper & Highlights | Venue | Tags |
-| :--- | :--- | :--- |
-| **Towards Robust Sparse-View 3D Gaussian Splatting via Hierarchical Depth and Multi-View Consistency**<br/><sub>Improving sparse-view 3DGS geometric fidelity via hierarchical depth supervision and multi-view geometric consistency.</sub><br/><sub>`Paper` · `Code` · `Project Page` *(coming soon)*</sub> | ![ACM ICMR 2026](https://img.shields.io/badge/ACM_ICMR_2026-Accepted-00E5FF?style=flat-square&labelColor=070D1D) | `3DGS` `Sparse-View` `Depth Prior` |
-| **Generative AI for Online Collaborative Learning**<br/><sub>Investigating how Generative AI shapes interaction structures and discussion quality in online collaborative learning.</sub><br/><sub>`Paper` · `Code`</sub> | ![ICDEL Best Student Paper](https://img.shields.io/badge/ICDEL-Best_Student_Paper-F59E0B?style=flat-square&labelColor=070D1D) | `LLMs` `NLP` `SNA` |
-
 ## 🚀 Research Projects & Notes | 代表项目与研究笔记
 
 | Project | Overview | Keywords / Stack |

@@ -27,26 +27,6 @@
 - **🎬 视频生成模型（Video Models）**：视频扩散 Transformer（DiT）与 Flow Matching、相机可控与 3D/4D 几何一致的视频合成、以视频先验反哺三维场景补全与世界建模。
 - **📐 空间智能与结构化几何**：基于 VGGT / SegVGGT 的前馈语义三维重建、目标查询（Object Queries）以及面向可编辑三维资产的 CAD 检索与对齐。
 
-## 📄 学术论文
-
-### 1. Towards Robust Sparse-View 3D Gaussian Splatting via Hierarchical Depth and Multi-View Consistency
-**ACM ICMR 2026**
-
-面向稀疏视角下的 3D Gaussian Splatting 重建难题，引入层级深度监督与多视角几何一致性约束，显著提升三维几何恢复质量与鲁棒性。
-
-`3D Gaussian Splatting` · `稀疏视角重建` · `深度先验`  
-Paper · Code · Project Page *(coming soon)*
-
----
-
-### 2. Generative AI for Online Collaborative Learning
-**ICDEL · 最佳学生论文奖（Best Student Paper Award）**
-
-研究生成式人工智能如何影响在线协作学习中的交互网络结构与讨论质量。
-
-`大语言模型` · `自然语言处理` · `社会网络分析`  
-Paper · Code
-
 ## 🚀 代表项目与研究笔记
 
 - **SegGeoGS**：融合层级深度监督与多视角几何一致性的稀疏视角 3DGS 重建框架。
